@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TKJ - Teknik Komputer & Jaringan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fas fa-network-wired"></i> TKJ TECH
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#beranda" class="nav-item">Beranda</a>
+                <a href="#tentang" class="nav-item">Tentang</a>
+                <a href="#keahlian" class="nav-item">Kompetensi</a>
+                <a href="#karir" class="nav-item">Prospek Karir</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header id="beranda" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge">Kompetensi Keahlian</span>
+                <h1>Teknik Komputer <br><span class="text-gradient">& Jaringan</span></h1>
+                <p>Mempersiapkan tenaga ahli profesional di bidang instalasi jaringan, administrasi server, merakit komputer, serta troubleshooting hardware dan software.</p>
+                <a href="#tentang" class="btn-hero">Jelajahi Jurusan</a>
+            </div>
+            <div class="hero-visual">
+                <div class="code-box">
+                    <pre><code><span class="comment">// Initialize TKJ Student</span>
+<span class="keyword">const</span> student = <span class="keyword">new</span> <span class="class-name">TKJEngine</span>();
+student.<span class="method">learn</span>(<span class="string">"Networking & Server"</span>);
+student.<span class="property">status</span> = <span class="string">"Ready to Route"</span>;
+
+<span class="pulse">$ ping internet -t ...</span></code></pre>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="tentang" class="tentang">
+        <div class="section-container text-center">
+            <h2>Apa itu TKJ?</h2>
+            <div class="divider"></div>
+            <p class="lead-text">
+                Teknik Komputer dan Jaringan (TKJ) adalah model pendidikan kejuruan yang fokus pada teknologi informasi dan komunikasi. Di sini, siswa tidak hanya belajar teori, tetapi lebih banyak melakukan simulasi dan praktik langsung membangun infrastruktur jaringan komputer skala lokal maupun luas (WAN).
+            </p>
+        </div>
+    </section>
+
+    <section id="keahlian" class="keahlian">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2>Materi & Kompetensi Inti</h2>
+                <p>Beberapa keahlian utama yang dikuasai oleh siswa TKJ:</p>
+            </div>
+            
+            <div class="grid-cards">
+                <div class="card card-blue">
+                    <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Jaringan Komputer</h3>
+                    <p>Merancang, mengonfigurasi, dan merawat jaringan LAN, WAN, Routing (MikroTik/Cisco), dan keamanan jaringan jaringan.</p>
+                </div>
+                <div class="card card-cyan">
+                    <div class="card-icon"><i class="fas fa-server"></i></div>
+                    <h3>Administrasi Server</h3>
+                    <p>Instalasi dan konfigurasi sistem operasi server (Linux & Windows Server), DNS, Web Server, FTP, dan Cloud Computing.</p>
+                </div>
+                <div class="card card-indigo">
+                    <div class="card-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Perakitan & Perbaikan</h3>
+                    <p>Merakit PC/Laptop dari nol, melakukan diagnosis kerusakan hardware, instalasi OS, serta perawatan berkala (maintenance).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="karir" class="karir">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2>Peluang Kerja / Karir</h2>
+                <p>Lulusan TKJ memiliki spektrum pekerjaan yang sangat luas di industri digital:</p>
+            </div>
+
+            <div class="grid-list">
+                <div class="list-item">
+                    <i class="fas fa-check-circle check-icon"></i>
+                    <div>
+                        <h4>Network Engineer</h4>
+                        <p>Mengatur konektivitas jaringan internet di perusahaan swasta atau instansi pemerintah.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <i class="fas fa-check-circle check-icon"></i>
+                    <div>
+                        <h4>System Administrator</h4>
+                        <p>Mengelola data center dan server agar layanan aplikasi online tetap berjalan lancar tanpa hambatan.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <i class="fas fa-check-circle check-icon"></i>
+                    <div>
+                        <h4>IT Support & Technician</h4>
+                        <p>Menangani keluhan teknis seputar perangkat keras komputer, printer, dan masalah software operasional.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <i class="fas fa-check-circle check-icon"></i>
+                    <div>
+                        <h4>Wirausaha / ISP Lokal</h4>
+                        <p>Mendirikan usaha perbaikan komputer, atau membangun jaringan internet lingkungan (RT/RW Net).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3><i class="fas fa-network-wired text-cyan"></i> TKJ TECH</h3>
+                <p>Membentuk Generasi Unggul di Bidang Infrastruktur Jaringan.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            &copy; 2026 Jurusan TKJ. All Rights Reserved. Designed for Future Engineers.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
